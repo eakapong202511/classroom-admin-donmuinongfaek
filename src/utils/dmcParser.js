@@ -146,6 +146,8 @@ export async function parseDmcExcelFile(file, classrooms = []) {
     throw new Error('ไม่พบแถวหัวคอลัมน์มาตรฐาน DMC (ต้องมีคอลัมน์ ชื่อ, นามสกุล, ชั้น หรือ เลขประจำตัวนักเรียน)');
   }
 
+  const rawHeaders = rows[headerRowIdx].map((h, i) => normalizeText(h) || `คอลัมน์_${i + 1}`);
+
   // ตรวจจับคอลัมน์ เลขประจำตัวประชาชน (13 หลัก) กับ เลขประจำตัวนักเรียน (รหัสโรงเรียน) จากทั้งชื่อหัวคอลัมน์และรูปแบบข้อมูลจริง
   // เพราะไฟล์ DMC ของ สพฐ. มักตั้งชื่อหัวคอลัมน์ทั้ง Col C (13 หลัก) และ Col F (รหัส นร.) ว่า "เลขประจำตัวนักเรียน" เหมือนกัน!
   const sampleRows = rows.slice(headerRowIdx + 1, headerRowIdx + 15);
