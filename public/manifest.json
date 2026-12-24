@@ -1,0 +1,18 @@
+{
+  "name": "ระบบธุรการชั้นเรียน โรงเรียนบ้านดอนมุยหนองแฝก",
+  "short_name": "ธุรการชั้นเรียน",
+  "description": "ระบบธุรการชั้นเรียนแบบครบวงจร โรงเรียนบ้านดอนมุยหนองแฝก",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "lang": "th",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

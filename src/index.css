@@ -1,0 +1,431 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Sarabun', system-ui, -apple-system, sans-serif;
+    background-color: #edf5fc;
+    color: #1e293b;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Prompt', 'Sarabun', sans-serif;
+  }
+}
+
+/* Royal Navy School Portal Sidebar */
+.sidebar-royal {
+  background: linear-gradient(180deg, #0d3b7d 0%, #0f4694 50%, #092d63 100%);
+  box-shadow: 4px 0 24px rgba(9, 45, 99, 0.18);
+}
+
+/* Soft Portal Card */
+.card-portal {
+  background: #ffffff;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(186, 224, 255, 0.75);
+  box-shadow: 0 6px 22px rgba(15, 59, 125, 0.06);
+}
+
+/* Glossy 3D Gradient Buttons & Active Pills */
+.btn-glossy-blue {
+  background: linear-gradient(180deg, #43bfff 0%, #1d88f5 52%, #0e63d6 100%);
+  color: #ffffff;
+  border: 1px solid rgba(147, 213, 255, 0.65);
+  box-shadow: 0 4px 12px rgba(20, 118, 232, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.65);
+  transition: all 0.18s ease;
+}
+.btn-glossy-blue:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(20, 118, 232, 0.45), inset 0 1px 1px rgba(255, 255, 255, 0.75);
+}
+
+.btn-glossy-green {
+  background: linear-gradient(180deg, #45de86 0%, #1fbe65 52%, #13964c 100%);
+  color: #ffffff;
+  border: 1px solid rgba(134, 239, 172, 0.6);
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.6);
+  transition: all 0.18s ease;
+}
+.btn-glossy-green:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.btn-glossy-purple {
+  background: linear-gradient(180deg, #b570ff 0%, #8b41f2 52%, #6d28d9 100%);
+  color: #ffffff;
+  border: 1px solid rgba(216, 180, 254, 0.6);
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.55);
+  transition: all 0.18s ease;
+}
+.btn-glossy-purple:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.btn-glossy-amber {
+  background: linear-gradient(180deg, #ffcb47 0%, #f59a16 52%, #dc7602 100%);
+  color: #ffffff;
+  border: 1px solid rgba(253, 224, 71, 0.65);
+  box-shadow: 0 4px 12px rgba(234, 138, 12, 0.34), inset 0 1px 1px rgba(255, 255, 255, 0.65);
+  transition: all 0.18s ease;
+}
+.btn-glossy-amber:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.btn-glossy-rose {
+  background: linear-gradient(180deg, #ff6c85 0%, #f43b5c 52%, #d91c40 100%);
+  color: #ffffff;
+  border: 1px solid rgba(253, 164, 175, 0.65);
+  box-shadow: 0 4px 12px rgba(225, 29, 72, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.6);
+  transition: all 0.18s ease;
+}
+.btn-glossy-rose:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+/* 5 Vibrant Glossy KPI Cards */
+.kpi-blue {
+  background: linear-gradient(145deg, #42b8ff 0%, #1d82f2 55%, #1158c9 100%);
+  box-shadow: 0 8px 20px rgba(23, 114, 230, 0.28), inset 0 1px 1px rgba(255, 255, 255, 0.55);
+}
+.kpi-green {
+  background: linear-gradient(145deg, #3fd980 0%, #1db55f 55%, #128a46 100%);
+  box-shadow: 0 8px 20px rgba(22, 163, 74, 0.28), inset 0 1px 1px rgba(255, 255, 255, 0.55);
+}
+.kpi-amber {
+  background: linear-gradient(145deg, #ffc845 0%, #f59611 55%, #dc7100 100%);
+  box-shadow: 0 8px 20px rgba(234, 138, 12, 0.28), inset 0 1px 1px rgba(255, 255, 255, 0.55);
+}
+.kpi-purple {
+  background: linear-gradient(145deg, #b46eff 0%, #893ef0 55%, #6622cc 100%);
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.28), inset 0 1px 1px rgba(255, 255, 255, 0.55);
+}
+.kpi-rose {
+  background: linear-gradient(145deg, #ff6b84 0%, #f23759 55%, #d1173b 100%);
+  box-shadow: 0 8px 20px rgba(225, 29, 72, 0.28), inset 0 1px 1px rgba(255, 255, 255, 0.55);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #b8d3ee;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8bb4df;
+}
+
+/* Visible horizontal scrollbar for wide DMC student table (Top synced bar) */
+.table-scroll-x {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #93c5fd #eef6ff;
+}
+.table-scroll-top {
+  overflow-x: scroll;
+  overflow-y: hidden;
+  height: 16px;
+  scrollbar-width: auto;
+  scrollbar-color: #2563eb #dbeafe;
+}
+.table-scroll-top::-webkit-scrollbar {
+  height: 12px;
+}
+.table-scroll-top::-webkit-scrollbar-track {
+  background: #dbeafe;
+  border-radius: 9999px;
+}
+.table-scroll-top::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, #38b6ff, #1d7df0, #4f46e5);
+  border-radius: 9999px;
+  border: 2px solid #dbeafe;
+}
+
+/* Prominent Animated Glossy Filter Pills (Year/Term & Classroom) */
+@keyframes shimmerSweep {
+  0% { transform: translateX(-130%) skewX(-20deg); }
+  45%, 100% { transform: translateX(240%) skewX(-20deg); }
+}
+
+.filter-pill-year,
+.filter-pill-class {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.22s ease, filter 0.22s ease;
+}
+.filter-pill-year {
+  background: linear-gradient(135deg, #0ea5e9 0%, #1d7df0 55%, #1e40af 100%);
+  color: #ffffff;
+  border: 1px solid rgba(147, 213, 255, 0.8);
+  box-shadow: 0 5px 15px rgba(29, 125, 240, 0.34), inset 0 1px 1px rgba(255, 255, 255, 0.65);
+}
+.filter-pill-class {
+  background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 55%, #4338ca 100%);
+  color: #ffffff;
+  border: 1px solid rgba(196, 181, 253, 0.8);
+  box-shadow: 0 5px 15px rgba(99, 102, 241, 0.34), inset 0 1px 1px rgba(255, 255, 255, 0.6);
+}
+.filter-pill-year::after,
+.filter-pill-class::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 42%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.32), transparent);
+  pointer-events: none;
+  animation: shimmerSweep 4.2s ease-in-out infinite;
+}
+.filter-pill-class::after {
+  animation-delay: 1.6s;
+}
+.filter-pill-year:hover,
+.filter-pill-class:hover {
+  transform: translateY(-2px) scale(1.02);
+  filter: brightness(1.07);
+}
+.filter-pill-year select option,
+.filter-pill-class select option {
+  color: #0f172a;
+  background-color: #ffffff;
+}
+
+/* Vibrant Animated Login User Cards & PIN Keypad */
+@keyframes floatArrow {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(4px); }
+}
+.login-user-card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ffffff 0%, #f4faff 100%);
+  border: 1.5px solid #bae0ff;
+  box-shadow: 0 5px 14px rgba(15, 70, 148, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  transition: transform 0.24s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.24s ease, border-color 0.24s ease, background 0.24s ease;
+}
+.login-user-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.22), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.55s ease;
+  pointer-events: none;
+}
+.login-user-card:hover {
+  transform: translateY(-3px) scale(1.015);
+  border-color: #2563eb;
+  background: linear-gradient(135deg, #ffffff 0%, #e0f2fe 100%);
+  box-shadow: 0 12px 26px rgba(29, 125, 240, 0.24), 0 0 0 3px rgba(56, 189, 248, 0.18);
+}
+.login-user-card:hover::after {
+  left: 140%;
+}
+.login-user-card:hover .login-arrow {
+  animation: floatArrow 0.8s ease-in-out infinite;
+  color: #1d4ed8;
+}
+.pin-key-btn {
+  background: linear-gradient(180deg, #ffffff 0%, #f0f7ff 100%);
+  border: 1.5px solid #cde4fb;
+  box-shadow: 0 3px 8px rgba(15, 70, 148, 0.08), inset 0 1px 0 #ffffff;
+  transition: transform 0.14s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.14s ease, border-color 0.14s ease;
+}
+.pin-key-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  border-color: #38bdf8;
+  background: linear-gradient(180deg, #ffffff 0%, #e0f2fe 100%);
+  box-shadow: 0 6px 14px rgba(29, 125, 240, 0.18);
+}
+.pin-key-btn:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+/* Official Thai Government A4 Report Typography (TH SarabunPSK 16px body / 18px headings) */
+.report-official {
+  font-family: 'TH SarabunPSK', 'TH Sarabun New', 'Sarabun', sans-serif !important;
+  font-size: 16px !important;
+  line-height: 1.38 !important;
+  color: #0f172a !important;
+}
+.report-official .report-title {
+  font-family: 'TH SarabunPSK', 'TH Sarabun New', 'Sarabun', sans-serif !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  -webkit-text-stroke: 0.35px #0f172a;
+}
+.report-official table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 16px !important;
+}
+.report-official th,
+.report-official td {
+  border: 1px solid #1e293b;
+  padding: 4px 7px;
+  vertical-align: middle;
+}
+.report-official thead th {
+  background-color: #f8fafc;
+  font-weight: 700;
+}
+.report-official .row-section {
+  background-color: #d6e6f7;
+  font-weight: 700;
+}
+.report-official .row-highlight {
+  background-color: #9ab8ea;
+  font-weight: 700;
+}
+/* Fixed single-line metadata & 2-col footer so A4 print matches screen preview identically on 1 page */
+.report-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+}
+.report-meta-row > div {
+  white-space: nowrap;
+}
+.report-footer-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 20px;
+  align-items: start;
+}
+.report-signatures {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding-top: 4px;
+  text-align: center;
+}
+.report-sheet-landscape .report-footer-grid {
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 18px;
+}
+.report-sheet-landscape .report-signatures {
+  gap: 12px;
+}
+.report-sheet-landscape th,
+.report-sheet-landscape td {
+  padding: 3px 5px;
+  font-size: 15px !important;
+}
+
+.print-page-frame {
+  width: 100%;
+  border-collapse: collapse;
+  border: none !important;
+}
+.print-page-frame > thead > tr > td,
+.print-page-frame > tbody > tr > td,
+.print-page-frame > tfoot > tr > td {
+  border: none !important;
+  padding: 0 !important;
+  vertical-align: top;
+}
+.print-page-spacer {
+  display: none;
+}
+
+/* Official Thai School A4 Print Styles (margin: 0 removes browser date/title/URL header & footer!) */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  html,
+  body,
+  #root,
+  .min-h-screen {
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: auto !important;
+    font-family: 'TH SarabunPSK', 'TH Sarabun New', 'Sarabun', sans-serif !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  aside,
+  header,
+  nav,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+  }
+  .print-sheet {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 12mm !important;
+    margin: 0 !important;
+    max-width: none !important;
+    border-radius: 0 !important;
+    background: #ffffff !important;
+  }
+  .print-page-frame > thead {
+    display: table-header-group;
+  }
+  .print-page-frame > tfoot {
+    display: table-footer-group;
+  }
+  .print-page-spacer {
+    display: block !important;
+    height: 11mm !important;
+  }
+  .report-official .print-page-frame > thead > tr > td,
+  .report-official .print-page-frame > tbody > tr > td,
+  .report-official .print-page-frame > tfoot > tr > td {
+    border: none !important;
+    padding: 0 !important;
+  }
+  .report-official th,
+  .report-official td {
+    padding: 3px 6px !important;
+  }
+  .report-meta-row {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: baseline !important;
+    gap: 8px !important;
+  }
+  .report-meta-row > div {
+    white-space: nowrap !important;
+  }
+  .report-footer-grid {
+    display: grid !important;
+    grid-template-columns: 1.05fr 0.95fr !important;
+    gap: 18px !important;
+    margin-top: 14px !important;
+  }
+  .report-signatures {
+    gap: 14px !important;
+  }
+  .signature-block {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
