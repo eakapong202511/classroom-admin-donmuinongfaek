@@ -369,8 +369,12 @@
   header,
   nav,
   footer,
-  .no-print {
+  .no-print,
+  body > :not(#root),
+  a[href*='netlify.com'],
+  iframe[src*='netlify'] {
     display: none !important;
+    visibility: hidden !important;
   }
   main {
     padding: 0 !important;
@@ -394,7 +398,10 @@
   }
   .print-page-spacer {
     display: block !important;
-    height: 11mm !important;
+    height: 10mm !important;
+  }
+  .report-sheet-landscape .print-page-spacer {
+    height: 8mm !important;
   }
   .report-official .print-page-frame > thead > tr > td,
   .report-official .print-page-frame > tbody > tr > td,
@@ -402,9 +409,18 @@
     border: none !important;
     padding: 0 !important;
   }
+  .report-official tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
   .report-official th,
   .report-official td {
     padding: 3px 6px !important;
+  }
+  .report-sheet-landscape th,
+  .report-sheet-landscape td {
+    padding: 2px 5px !important;
+    font-size: 14.5px !important;
   }
   .report-meta-row {
     display: flex !important;
@@ -418,11 +434,11 @@
   .report-footer-grid {
     display: grid !important;
     grid-template-columns: 1.05fr 0.95fr !important;
-    gap: 18px !important;
-    margin-top: 14px !important;
+    gap: 16px !important;
+    margin-top: 12px !important;
   }
   .report-signatures {
-    gap: 14px !important;
+    gap: 10px !important;
   }
   .signature-block {
     break-inside: avoid;

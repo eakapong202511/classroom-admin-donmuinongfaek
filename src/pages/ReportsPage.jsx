@@ -431,11 +431,11 @@ export default function ReportsPage() {
                 <table>
                   <thead>
                     <tr>
-                      <th className="text-center w-12">เลขที่</th>
-                      <th className="text-center w-20">รหัส นร.</th>
-                      <th className="text-left">ชื่อ–นามสกุล</th>
-                      <th className="text-center w-20">ชั้น/ห้อง</th>
-                      <th className="text-left">ผู้ปกครอง / เบอร์โทร</th>
+                      <th className="text-center w-10">เลขที่</th>
+                      <th className="text-center w-16">รหัส นร.</th>
+                      <th className="text-left whitespace-nowrap">ชื่อ–นามสกุล</th>
+                      <th className="text-center whitespace-nowrap">ชั้น/ห้อง</th>
+                      <th className="text-left whitespace-nowrap">ผู้ปกครอง / เบอร์โทร</th>
                       <th className="text-left">ที่อยู่ปัจจุบัน</th>
                     </tr>
                   </thead>
@@ -447,9 +447,9 @@ export default function ReportsPage() {
                       <tr key={s.student_id}>
                         <td className="text-center">{s.student_no || i + 1}</td>
                         <td className="text-center">{s.student_code || '-'}</td>
-                        <td>{s.prefix}{s.first_name} {s.last_name}</td>
-                        <td className="text-center">{getClassLabel(s.class_id)}</td>
-                        <td>{s.parent_name || '-'} {s.parent_phone && `(${s.parent_phone})`}</td>
+                        <td className="whitespace-nowrap">{s.prefix}{s.first_name} {s.last_name}</td>
+                        <td className="text-center whitespace-nowrap">{getClassLabel(s.class_id)}</td>
+                        <td className="whitespace-nowrap">{s.parent_name || '-'} {s.parent_phone && `(${s.parent_phone})`}</td>
                         <td>{s.address || '-'}</td>
                       </tr>
                     ))}
